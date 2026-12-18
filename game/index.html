@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lentera Kartu — Duel Penjaga Senja</title>
+<meta name="description" content="Game kartu duel 1v1 melawan AI: nyalakan lentera, panggil penjaga senja, dan padamkan kabut sebelum fajar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true">
+  <svg id="landscape" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMax slice" focusable="false">
+    <circle cx="1055" cy="150" r="86" fill="#ffb35c" opacity="0.9"/>
+    <circle cx="1055" cy="150" r="120" fill="#ff9d5c" opacity="0.22"/>
+    <path d="M0 520 L190 350 L340 500 L520 330 L700 510 L880 370 L1060 520 L1280 400 L1280 800 L0 800 Z" fill="#4a2f6e" opacity="0.72"/>
+    <path d="M0 610 L240 470 L430 600 L650 460 L870 610 L1090 490 L1280 600 L1280 800 L0 800 Z" fill="#33204f" opacity="0.88"/>
+    <g fill="#241539">
+      <path d="M120 800 L120 640 L104 640 L150 600 L196 640 L180 640 L180 800 Z"/>
+      <path d="M96 606 L150 566 L204 606 L188 606 L150 582 L112 606 Z"/>
+      <path d="M112 566 L150 534 L188 566 L176 566 L150 546 L124 566 Z"/>
+      <rect x="146" y="506" width="8" height="30"/>
+    </g>
+    <rect x="140" y="668" width="20" height="28" rx="3" fill="#ffd23f" opacity="0.92"/>
+    <path d="M0 800 L0 716 Q320 668 640 706 Q960 744 1280 700 L1280 800 Z" fill="#1d1233"/>
+    <path d="M0 748 Q320 706 640 738 Q960 770 1280 732" fill="none" stroke="#7ac74f" stroke-width="3" opacity="0.35"/>
+    <path d="M0 776 Q320 738 640 766 Q960 794 1280 762" fill="none" stroke="#7ac74f" stroke-width="3" opacity="0.25"/>
+  </svg>
+  <div id="fireflies"></div>
+</div>
+
+<main id="app" aria-label="Lentera Kartu, duel penjaga senja"></main>
+<div id="fx" aria-hidden="true"></div>
+<p id="live" class="sr-only" role="status" aria-live="polite"></p>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
